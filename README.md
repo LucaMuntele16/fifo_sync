@@ -1,6 +1,4 @@
 # FIFO SystemVerilog Design & Verification
-
-## What is this?
 This is a project I built to learn how to design and verify hardware using **SystemVerilog**. It's more than just a simple FIFO; it includes a modular testbench using **Object-Oriented Programming (OOP)**, which is the standard in the industry right now.
 
 I started with a Synchronous FIFO, then built a verification environment to make sure it actually works.
